@@ -1,0 +1,898 @@
+    :root {
+        --primary-color: rgb(52, 52, 52);
+        --main-color: rgb(116, 129, 130);
+    }
+
+    p {
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        line-height: 1.42857143;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    a,
+    a:hover,
+    a:focus {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .bg-gray {
+        background: #f7f7f7;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: "Montserrat", sans-serif;
+    }
+
+    /* ============startHeader============ */
+    header {
+        min-height: 100vh;
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(imgs/bg.jpg);
+        background-position: 0px 0px;
+        background-size: cover;
+    }
+
+    .header-content h5 {
+        font-size: 50px;
+        font-weight: 800;
+        padding-bottom: 20px;
+    }
+
+    .header-content h1 {
+        padding-bottom: 20px;
+        font-size: 60px;
+        font-weight: 500;
+        line-height: 72px;
+    }
+
+    .header-content h1 span {
+        font-weight: 200;
+
+    }
+
+
+    .header-content h1::after {
+        content: "";
+        animation: typing 10s steps(1) infinite;
+    }
+
+    @keyframes typing {
+        0% {
+            content: "|";
+        }
+
+        1% {
+            content: "D|";
+        }
+
+        2% {
+            content: "De|";
+        }
+
+        3% {
+            content: "Des|";
+        }
+
+        4% {
+            content: "Desi|";
+        }
+
+        5% {
+            content: "Desig|";
+        }
+
+        6% {
+            content: "Design|";
+        }
+
+        7% {
+            content: "Designe|";
+        }
+
+        8% {
+            content: "Designer|";
+        }
+
+        10% {
+            content: "Designe|";
+        }
+
+        11% {
+            content: "Design|";
+        }
+
+        12% {
+            content: "Desig|";
+        }
+
+        13% {
+            content: "Desi|";
+        }
+
+        14% {
+            content: "Des|";
+        }
+
+        15% {
+            content: "De|";
+        }
+
+        16% {
+            content: "D|";
+        }
+
+        17% {
+            content: "|";
+        }
+
+        18% {
+            content: "D|";
+        }
+
+        19% {
+            content: "De|";
+        }
+
+        20% {
+            content: "Dev|";
+        }
+
+        21% {
+            content: "Deve|";
+        }
+
+        22% {
+            content: "Devel|";
+        }
+
+        23% {
+            content: "Develo|";
+        }
+
+        24% {
+            content: "Develop|";
+        }
+
+        25% {
+            content: "Develope|";
+        }
+
+        26% {
+            content: "Developer|";
+        }
+
+        28% {
+            content: "Develope|";
+        }
+
+        29% {
+            content: "Develop|";
+        }
+
+        30% {
+            content: "Develo|";
+        }
+
+        31% {
+            content: "Devel|";
+        }
+
+        32% {
+            content: "Deve|";
+        }
+
+        33% {
+            content: "Dev|";
+        }
+
+        34% {
+            content: "De|";
+        }
+
+        35% {
+            content: "D|";
+        }
+
+        36% {
+            content: "|";
+        }
+
+        37% {
+            content: "R|";
+        }
+
+        38% {
+            content: "Ro|";
+        }
+
+        39% {
+            content: "Roa|";
+        }
+
+        40% {
+            content: "Roaa|";
+        }
+
+        41% {
+            content: "Roaa |";
+        }
+
+        42% {
+            content: "Roaa M|";
+        }
+
+        43% {
+            content: "Roaa Mo|";
+        }
+
+        44% {
+            content: "Roaa Mou|";
+        }
+
+        45% {
+            content: "Roaa Moun|";
+        }
+
+        46% {
+            content: "Roaa Mouni|";
+        }
+
+        47% {
+            content: "Roaa Mounir|";
+        }
+
+        100% {
+            content: "Roaa Mounir|";
+        }
+    }
+
+    .headerIcons {
+        padding-bottom: 20px;
+    }
+
+    .headerIcons span i {
+        font-size: 14px;
+        width: 35px;
+        height: 35px;
+        line-height: 35px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.3);
+    }
+
+    /* ============endHeader============ */
+
+    /* ============startnavBar============ */
+    .navbar {
+        backdrop-filter: none !important;
+        box-shadow: none !important;
+    }
+
+    .navbar-brand {
+        color: white;
+        font-size: 18px;
+        font-weight: 800;
+        font-family: "Montserrat", sans-serif;
+        line-height: 26px;
+    }
+
+    .navbar-brand:hover {
+        color: white;
+    }
+
+    .nav-link {
+        margin-left: 25px;
+        position: relative;
+        color: white;
+        font: 400 14px "Poppins", sans-serif;
+        transition: color 0.3s;
+    }
+
+
+    .nav-link:not(.active)::after {
+        content: '';
+        position: absolute;
+        bottom: 20%;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: #1c1c1c;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.4s ease;
+    }
+
+    .nav-link.active::after {
+        content: '';
+        position: absolute;
+        bottom: 20%;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: white;
+        transform: scaleX(1);
+        transform-origin: left;
+    }
+
+    .nav-link:hover::after,
+    .nav-link:focus::after {
+        transform: scaleX(1);
+    }
+
+    .nav-link:hover,
+    .nav-link:focus {
+        color: #fff;
+    }
+
+    .nav-link.active::after,
+    .navbar-nav .nav-link.active,
+    .navbar-nav .nav-link.show {
+        color: white;
+    }
+
+    .navbar {
+        background-color: transparent;
+        transition: background-color 0.3s, color 0.3s;
+    }
+
+    body:has(.nav-link[href="#about"].active) .navbar,
+    body:has(.nav-link[href="#Services"].active) .navbar,
+    body:has(.nav-link[href="#Works"].active) .navbar,
+    body:has(.nav-link[href="#Clients"].active) .navbar,
+    body:has(.nav-link[href="#Team"].active) .navbar,
+    body:has(.nav-link[href="#Contact"].active) .navbar {
+        background-color: white !important;
+
+
+    }
+
+    body:has(.nav-link[href="#about"].active) .nav-link,
+    body:has(.nav-link[href="#about"].active) .navbar-brand,
+    body:has(.nav-link[href="#Services"].active) .nav-link,
+    body:has(.nav-link[href="#Services"].active) .navbar-brand,
+    body:has(.nav-link[href="#Works"].active) .nav-link,
+    body:has(.nav-link[href="#Works"].active) .navbar-brand,
+    body:has(.nav-link[href="#Clients"].active) .nav-link,
+    body:has(.nav-link[href="#Clients"].active) .navbar-brand,
+    body:has(.nav-link[href="#Team"].active) .nav-link,
+    body:has(.nav-link[href="#Team"].active) .navbar-brand,
+    body:has(.nav-link[href="#Contact"].active) .nav-link,
+    body:has(.nav-link[href="#Contact"].active) .navbar-brand {
+        color: black !important;
+
+    }
+
+    /* ============endnavBar============ */
+
+    /* ============startAbout============ */
+    .progress-bar {
+        flex-direction: row;
+        justify-content: space-between;
+        background-color: rgb(28, 28, 28);
+        box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+    }
+
+    .progress {
+        --bs-progress-height: 1.3rem;
+    }
+
+    .btn-about button {
+        background: #1c1c1c;
+        color: #eee;
+        padding: 10px 30px;
+        border: 1px solid #1c1c1c;
+        border-radius: 5px;
+        font-size: 13px;
+    }
+
+    .btn-about .contact {
+        background: #fff;
+        color: #1c1c1c;
+        border: 1px solid #1c1c1c;
+    }
+
+    .btn-about .contact:hover {
+        background: #1c1c1c;
+        color: #eee;
+        border: 1px solid #1c1c1c;
+    }
+
+    .btn-about .download:hover {
+        background: #fff;
+        color: #1c1c1c;
+        border: 1px solid #1c1c1c;
+    }
+
+    .img-about img {
+        padding: 0 0 0 30px;
+        position: relative;
+        z-index: 999;
+    }
+
+    .img-about {
+        position: relative;
+    }
+
+    .img-about::after {
+        margin-left: 50px;
+        content: "";
+        width: 50%;
+        height: 80%;
+        position: absolute;
+        left: -35px;
+        bottom: -30px;
+        background-image: url('imgs/dots.png');
+        background-repeat: repeat;
+        z-index: 1;
+    }
+
+    .aboutText h3 {
+        font-weight: 800;
+        font-size: 30px;
+        line-height: 33px;
+
+    }
+
+    .aboutText .aboutTop,
+    p {
+        font-weight: 400;
+        font-size: 14px;
+        color: var(--main-color);
+        line-height: 24px;
+        padding-bottom: 20px;
+    }
+
+    .aboutText .jerry {
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--main-color);
+        line-height: 24px;
+    }
+
+    /* ============endAbout============ */
+
+
+    /*============startServices============ */
+    .service-text i {
+        font-size: 30px;
+        color: var(--main-color);
+        line-height: 30px;
+        font-size: 30px;
+        width: 70px;
+        height: 70px;
+        line-height: 70px;
+        background: #f4f4f4;
+        border-radius: 50%;
+        margin-bottom: 30px;
+        transition: 1S;
+    }
+
+    .service-text h6 {
+        font-size: 30px;
+        color: var(--primary-color);
+        line-height: 24px;
+        font-size: 18px;
+        font-weight: 800;
+    }
+
+    .service-text p {
+        font-size: 22px;
+        color: var(--main-color);
+        line-height: 24px;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .service-text:hover i {
+        color: #fff;
+        background-color: #1c1c1c;
+    }
+
+    /*============endServices============ */
+
+    /* ============startWork============ */
+    .top h3 {
+        font-weight: 900;
+        font-size: 40px;
+        position: relative;
+        display: inline-block;
+        z-index: 4;
+    }
+
+    .top h3::after {
+        margin-left: 50px;
+        content: "";
+        width: 100%;
+        height: 60%;
+        position: absolute;
+        left: -25%;
+        bottom: -10%;
+        background-image: url('imgs/dots.png');
+        background-repeat: repeat;
+        z-index: -1;
+    }
+
+    #Works .inner::after {
+        content: "";
+        background: rgba(255, 255, 255, 0.95);
+        position: absolute;
+        top: 5px;
+        left: 5px;
+        right: 5px;
+        bottom: 5px;
+        background: rgba(255, 255, 255, 0.95);
+        opacity: 0;
+        transition: all 0.5s;
+    }
+
+    #Works .inner:hover::after {
+        opacity: 1;
+
+    }
+
+    #Works .inner:hover .layer {
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+    .layer {
+        position: absolute;
+        top: 50%;
+        width: 100%;
+        z-index: 99;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        transform: translateY(100%);
+        transition: all 0.5s;
+        opacity: 0;
+    }
+
+    .icoLayer i {
+        display: inline-block;
+        width: 30px;
+        height: 30px;
+        line-height: 28px;
+        border-radius: 50%;
+        border: 1px solid #111;
+        background: #111;
+        color: #eee;
+    }
+
+    .icoLayer i:hover {
+        background: #eee;
+        color: #111;
+    }
+
+    .inner h6 {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+        color: var(--primary-color);
+    }
+
+    .nav-tabs {
+        border-bottom: none;
+        margin-bottom: 30px;
+    }
+
+    .nav-tabs .nav-link {
+        border: none;
+    }
+
+    .nav .nav-link {
+        color: rgb(34, 34, 34);
+        font-weight: 700;
+        font-size: 16px;
+        cursor: pointer;
+        position: relative;
+        z-index: 2;
+        margin: 0px 15px;
+
+    }
+
+    /* ============endWork============*/
+
+    /* ============startClients============*/
+    #Clients .imgclient {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin: 0 auto 15px;
+    }
+
+    .data p {
+        line-height: 1.6;
+        margin: 0;
+        font-size: 15px;
+        color: #748182;
+    }
+
+    .data h6 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 30px 0 5px;
+    }
+
+    .data span {
+        font-size: 12px;
+        font-weight: 600;
+        color: #888;
+        margin-bottom: 30px;
+    }
+
+    .carousel-indicators [data-bs-target] {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: rgb(52, 52, 52);
+    }
+
+    .count-up::before {
+        content: "0";
+        animation: count 1s steps(50) forwards;
+        display: inline-block;
+    }
+
+    @keyframes count {
+        10% {
+            content: "205";
+
+        }
+
+        20% {
+            content: "300";
+
+        }
+
+        30% {
+            content: "425";
+
+        }
+
+        40% {
+            content: "490";
+
+        }
+
+        50% {
+            content: "550";
+
+        }
+
+        60% {
+            content: "607";
+
+        }
+
+        70% {
+            content: "800";
+
+        }
+
+        80% {
+            content: "900";
+
+        }
+
+        90% {
+            content: "907";
+
+        }
+
+        100% {
+            content: "1000";
+
+        }
+    }
+
+    .count h3 {
+        font-weight: 900;
+        margin-bottom: 15px;
+        color: var(--primary-color);
+        font-size: 30px;
+    }
+
+    .count i {
+        margin-bottom: 14px;
+        color: var(--primary-color);
+        font-size: 30px;
+    }
+
+    .count h5 {
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: var(--main-color);
+        font-size: 15px;
+    }
+
+    /* ============endClients============*/
+    /* ============start team============*/
+    .singleTeam {
+        overflow: hidden;
+        max-width: 100%;
+        margin: auto;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+        cursor: pointer;
+    }
+
+    .img-team {
+        overflow: hidden;
+
+    }
+
+    .img-team img {
+        width: 100%;
+        display: block;
+        transition: transform 0.5s ease;
+    }
+
+
+    .img-team:hover img {
+        transform: scale(1.2);
+    }
+
+
+    .text-team {
+        border-radius: 0 0 6px 6px;
+        padding: 15px;
+        background-color: #343434;
+    }
+
+    .text-team h4,
+    h5 {
+        font-size: 25px;
+        font-weight: 500;
+        color: rgb(255, 255, 255);
+    }
+
+    .layerItem {
+        background-color: rgba(255, 255, 255, 0.95);
+        inset: 5px;
+        position: absolute;
+        z-index: 99;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease, transform 0.3s ease;
+        transform-origin: center;
+    }
+
+    .singleTeam:hover .layerItem {
+        opacity: 1;
+        transform: rotateY(360deg);
+    }
+
+    .icon-item {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+    }
+
+    .icon-item>li {
+        padding-right: 5px;
+        padding-left: 5px;
+    }
+
+    .icon-item i {
+        border: 1px solid #000;
+        color: #fff;
+        background-color: #000;
+        display: block;
+        font-size: 20px;
+        height: 40px;
+        width: 40px;
+        line-height: 40px;
+        text-align: center;
+        border-radius: 50%;
+        transition: color 0.3s ease, background-color 0.3s ease;
+    }
+
+    .icon-item i:hover {
+        color: #000;
+        background-color: #fff;
+    }
+
+    /* ============end team============*/
+    /* ============startCoctact============*/
+    .contactText i {
+        color: #000;
+        background-color: #f4f4f4;
+        display: block;
+        font-size: 20px;
+        height: 60px;
+        width: 60px;
+        line-height: 60px;
+        text-align: center;
+        margin: 20px auto;
+        border-radius: 50%;
+        transition: color 0.3s ease, background-color 0.3s ease;
+    }
+
+    .contactText i:hover {
+        color: #fff;
+        background-color: #000;
+    }
+
+    .contactText h6 {
+        margin: 20px auto;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--primary-color);
+    }
+
+    .contactText p {
+        margin: 20px auto;
+        font-size: 15px;
+        font-weight: 400;
+        color: var(--main-color);
+    }
+
+    .contact .form .buton {
+        padding: 20px 50px;
+    }
+
+    .buton-bg {
+        color: rgb(238, 238, 238);
+        background: rgb(28, 28, 28);
+    }
+
+    .form .buton {
+        margin-top: 30px;
+        font-size: 13px;
+        padding: 10px 40px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: rgb(28, 28, 28);
+        border-image: initial;
+        border-radius: 5px;
+        transition: 0.5s;
+    }
+
+    .form .buton:hover {
+        color: rgb(28, 28, 28);
+        background: white;
+
+    }
+
+    .form-control {
+        background-color: #f4f4f4;
+        border: none;
+    }
+
+    .form-control:focus {
+        border: none;
+        box-shadow: none;
+        outline: none;
+        background-color: #f4f4f4;
+
+    }
+
+    /* ============endCoctact============*/
+    /* ============footer============*/
+
+    footer {
+        background: #1c1c1c;
+        padding: 30px;
+    }
+
+    /* ============footer============*/
